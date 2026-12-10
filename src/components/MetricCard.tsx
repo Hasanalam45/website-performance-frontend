@@ -45,3 +45,4 @@ export function MetricCard({ title, value, subtitle, icon, badge, trend }: Metri
     </div>
   );
 }
+
